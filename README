@@ -1,0 +1,9 @@
+# ResolveIQ
+Full-stack fictional customer support demo. HTML frontend, FastAPI, Hindsight SDK, OpenAI and SQLite.
+
+1. Install Python 3.11+ and run `pip install -r requirements.txt`.
+2. Copy `.env.example` to `.env`. Enter your Hindsight service URL, API key, accessible memory bank ID, OpenAI API key and a strong reviewer key you choose. Never commit .env.
+3. Run `python -m uvicorn app:app --port 8000` and open http://localhost:8000.
+4. Submit a fictional issue, mark the outcome, enter a verified correction and reviewer key, retain the lesson, then ask a similar question. Indexing may take time.
+
+Deployment: use a Python web service (e.g. Render), build command `pip install -r requirements.txt`, start command `uvicorn app:app --host 0.0.0.0 --port $PORT`. Set environment variables in the hosting dashboard. GitHub Pages alone cannot run this backend. Configure persistent storage for SQLite if needed. This is a private hackathon prototype: add access controls, rate limits and privacy protections before exposing it publicly. API calls can cost money. No real customer data or transactions. SDK calls require live verification with your credentials.
